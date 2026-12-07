@@ -2,7 +2,7 @@ import 'package:meta/meta.dart';
 import 'package:parameterized_test/src/errors/parameterized_error.dart';
 import 'package:parameterized_test/src/errors/stack_trace_extension.dart';
 import 'package:parameterized_test/src/test_options/value_with_test_options.dart';
-import 'package:test/test.dart';
+import 'package:test_api/scaffolding.dart';
 
 /// Callback signature for test and group functions.
 typedef TestFunc =
