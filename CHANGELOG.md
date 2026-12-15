@@ -1,3 +1,8 @@
+## 2.1.0
+ - Replaced `test` with `test_api` as runtime dependency. This fixes version solving conflicts with packages that need a newer `analyzer`, like `injectable_generator` (#32).
+ - Minimum supported version is now Flutter 3.47 / Dart 3.13.
+ - Pure Dart users need to add `test` to their own `dev_dependencies`.
+
 ## 2.0.3
  - Added guard clause in `extractFunctionArgumentsSignature` to prevent `RangeError` on unexpected error formats.
  - Exported `CustomDescriptionBuilder`.
