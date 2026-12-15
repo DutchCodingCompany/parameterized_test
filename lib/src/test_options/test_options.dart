@@ -1,5 +1,5 @@
 import 'package:parameterized_test/src/test_options/value_with_test_options.dart';
-import 'package:test/test.dart';
+import 'package:test_api/scaffolding.dart';
 
 /// {@template TestOptions}
 /// Wrapper class for test options.
