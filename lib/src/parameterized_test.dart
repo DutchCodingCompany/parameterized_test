@@ -5,17 +5,16 @@ import 'package:parameterized_test/src/test_options/value_with_test_options.dart
 import 'package:test_api/scaffolding.dart';
 
 /// Callback signature for test and group functions.
-typedef TestFunc =
-    void Function(
-      Object? description,
-      dynamic Function() body, {
-      String? testOn,
-      Timeout? timeout,
-      Object? skip,
-      Object? tags,
-      Map<String, dynamic>? onPlatform,
-      int? retry,
-    });
+typedef TestFunc = void Function(
+  Object? description,
+  dynamic Function() body, {
+  String? testOn,
+  Timeout? timeout,
+  Object? skip,
+  Object? tags,
+  Map<String, dynamic>? onPlatform,
+  int? retry,
+});
 
 /// Callback signature for setUp and tearDown functions.
 typedef SetupFunc = void Function(dynamic Function());
